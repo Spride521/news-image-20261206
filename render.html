@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1024px; height: 1024px;
+    background: #f6f1e7;
+    font-family: "Noto Sans", "DejaVu Sans", sans-serif;
+    color: #191713;
+    overflow: hidden;
+  }
+  .page { width: 1024px; height: 1024px; padding: 30px 34px 26px; display: flex; flex-direction: column; }
+  /* ---------- header ---------- */
+  header { border-bottom: 5px solid #191713; padding-bottom: 12px; }
+  .kicker {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 17px; letter-spacing: 4px; font-weight: 700; color: #8a7d63;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-family: "Noto Serif", "DejaVu Serif", serif;
+    font-size: 74px; line-height: 1.02; font-weight: 900;
+    letter-spacing: -1px; margin-top: 6px;
+  }
+  .dateline {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 10px;
+  }
+  .date {
+    background: #b3261e; color: #fff; font-weight: 800;
+    font-size: 30px; letter-spacing: 1px; padding: 6px 18px;
+  }
+  .dateline .sub { font-size: 19px; color: #5c5546; font-weight: 600; }
+  /* ---------- grid ---------- */
+  .grid {
+    flex: 1; display: grid;
+    grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr 1fr;
+    gap: 16px; margin-top: 18px;
+  }
+  .card {
+    background: #fffdf7; border: 2px solid #191713;
+    border-radius: 10px; padding: 16px 18px 14px;
+    display: flex; gap: 16px; overflow: hidden;
+    align-items: center;
+  }
+  .icon {
+    flex: 0 0 118px; height: 118px; border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    margin-top: 2px;
+  }
+  .icon svg { width: 92px; height: 92px; }
+  .body { flex: 1; min-width: 0; }
+  .tag {
+    display: inline-block; font-size: 14px; font-weight: 800;
+    letter-spacing: 2.5px; text-transform: uppercase;
+    color: #fff; padding: 3px 9px; border-radius: 4px; margin-bottom: 7px;
+  }
+  h2 { font-size: 27px; line-height: 1.12; font-weight: 800; letter-spacing: -0.3px; }
+  p { font-size: 18.5px; line-height: 1.32; color: #3d382e; margin-top: 7px; }
+  /* ---------- footer ---------- */
+  footer {
+    margin-top: 16px; padding-top: 10px; border-top: 2px solid #191713;
+    display: flex; justify-content: space-between;
+    font-size: 15.5px; color: #6b6353; font-weight: 600;
+  }
+  /* accent colours */
+  .c-us  { background: #1f4e79; } .t-us  { background: #1f4e79; }
+  .c-cn  { background: #b3261e; } .t-cn  { background: #b3261e; }
+  .c-pk  { background: #7a5a12; } .t-pk  { background: #7a5a12; }
+  .c-me  { background: #14532d; } .t-me  { background: #14532d; }
+  .c-ua  { background: #5b4a8a; } .t-ua  { background: #5b4a8a; }
+  .c-te  { background: #0f766e; } .t-te  { background: #0f766e; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="kicker"><span>World News</span><span>One Picture &middot; One Day</span></div>
+    <h1>The World Today</h1>
+    <div class="dateline">
+      <div class="date">6 DECEMBER 2026</div>
+      <div class="sub">Sunday &mdash; six stories that defined the day</div>
+    </div>
+  </header>
+
+  <div class="grid">
+    <!-- 1. Fort Hood -->
+    <div class="card">
+      <div class="icon c-us">
+        <svg viewBox="0 0 100 100"><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 12 L50 88"/><path d="M50 12 L86 26 L50 40"/><path d="M18 88 L82 88"/></g><g fill="#fff"><circle cx="50" cy="52" r="4"/></g></svg>
+      </div>
+      <div class="body">
+        <span class="tag t-us">United States</span>
+        <h2>Firing squad executes Fort Hood gunman</h2>
+        <p>Nidal Hasan, who killed 13 at the Texas base in 2009, is put to death &mdash; the first US military execution since 1961.</p>
+      </div>
+    </div>
+
+    <!-- 2. Tunnel fire -->
+    <div class="card">
+      <div class="icon c-cn">
+        <svg viewBox="0 0 100 100"><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 82 L14 52 Q50 22 86 52 L86 82"/><path d="M14 82 L86 82"/></g><g fill="#ffcf5c"><path d="M50 34 C58 46 62 52 62 60 a12 12 0 1 1 -24 0 C38 52 42 46 50 34 Z"/></g></svg>
+      </div>
+      <div class="body">
+        <span class="tag t-cn">China</span>
+        <h2>Tunnel fire kills 26 in Fujian</h2>
+        <p>A truck catches fire inside an expressway tunnel; 26 people trapped behind it die, state media reports.</p>
+      </div>
+    </div>
+
+    <!-- 3. Pakistan mine -->
+    <div class="card">
+      <div class="icon c-pk">
+        <svg viewBox="0 0 100 100"><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 84 L38 34 L56 58 L70 40 L90 84 Z"/><path d="M38 34 L46 22 L54 34"/></g><g fill="#fff"><circle cx="50" cy="72" r="3"/></g></svg>
+      </div>
+      <div class="body">
+        <span class="tag t-pk">Pakistan</span>
+        <h2>Mine siege ends: 8 hostages dead</h2>
+        <p>Troops kill all seven gunmen at Barrick&rsquo;s Reko Diq mine; an Australian and two South Africans are among the dead.</p>
+      </div>
+    </div>
+
+    <!-- 4. Saudi / Houthi -->
+    <div class="card">
+      <div class="icon c-me">
+        <svg viewBox="0 0 100 100"><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 10 L62 34 L50 30 L38 34 Z"/><path d="M50 30 L50 66"/><path d="M38 66 L50 82 L62 66"/><path d="M30 88 L70 88"/></g><g fill="#ffcf5c"><path d="M50 84 l-5 10 h10 Z"/></g></svg>
+      </div>
+      <div class="body">
+        <span class="tag t-me">Middle East</span>
+        <h2>Saudis hit back as Houthis threaten Riyadh</h2>
+        <p>The Saudi-led coalition launches a &ldquo;decisive response&rdquo; after Houthi attacks on Saudi territory.</p>
+      </div>
+    </div>
+
+    <!-- 5. MI6 / Ukraine -->
+    <div class="card">
+      <div class="icon c-ua">
+        <svg viewBox="0 0 100 100"><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 10 L84 22 L84 48 C84 68 68 82 50 90 C32 82 16 68 16 48 L16 22 Z"/><path d="M35 50 L47 62 L66 40"/></g></svg>
+      </div>
+      <div class="body">
+        <span class="tag t-ua">Ukraine War</span>
+        <h2>MI6: 600,000 Russian troops killed</h2>
+        <p>Britain&rsquo;s spy chief says Russia&rsquo;s dead in Ukraine have passed 600,000 since the full-scale invasion began.</p>
+      </div>
+    </div>
+
+    <!-- 6. Crypto -->
+    <div class="card">
+      <div class="icon c-te">
+        <svg viewBox="0 0 100 100"><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="28" y="44" width="44" height="36" rx="6"/><path d="M38 44 L38 32 a12 12 0 0 1 24 0 L62 32"/><circle cx="50" cy="60" r="4" fill="#fff" stroke="none"/><path d="M50 64 L50 72"/></g><g fill="#ffcf5c"><path d="M74 14 l4 8 8 1 -6 6 2 8 -8 -4 -8 4 2 -8 -6 -6 8 -1 Z"/></g></svg>
+      </div>
+      <div class="body">
+        <span class="tag t-te">Technology</span>
+        <h2>AI finds cracks in internet crypto</h2>
+        <p>OpenAI and Anthropic say their models exposed flaws in the cryptography that secures the web.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <span>Sources: Reuters &middot; BBC &middot; AP &middot; SCMP &middot; The Verge</span>
+    <span>6 December 2026</span>
+  </footer>
+</div>
+</body>
+</html>
